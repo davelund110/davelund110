@@ -1,6 +1,6 @@
 # Dave Lund ⚡
 
-I work on the Lightning Network for Bitcoin (BIP-110, BLAKE2b, XBT). I run LNrank, an explorer for every node and channel, and I write protocol changes for Lightning: the spec, the code in lnd and Core Lightning, and the tests that run the two against each other.
+I build on the Lightning Network for Bitcoin (BIP-110, BLAKE2b, XBT). I run LNrank, an explorer indexing every node and channel, and contribute Lightning protocol improvements across specifications and implementations, including LND and Core Lightning.
 
 ## Current focus
 
