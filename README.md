@@ -2,6 +2,8 @@
 
 I build on the Lightning Network for Bitcoin (BIP-110, BLAKE2b, XBT). I run LNrank, an explorer indexing every node and channel, and contribute Lightning protocol improvements across specifications and implementations, including LND and Core Lightning.
 
+[![LNrank](https://lnrank.com/badge/network-small.svg)](https://lnrank.com)
+
 ## Current focus
 
 | Area | What I'm doing |
