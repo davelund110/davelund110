@@ -1,10 +1,20 @@
 # Dave Lund ⚡
 
-I build on the Lightning Network for Bitcoin (BIP-110, BLAKE2b, XBT). I run LNrank, an explorer indexing every node and channel, and contribute Lightning protocol improvements across specifications and implementations, including LND and Core Lightning.
+I build on Bitcoin. I run LNrank, an explorer indexing every Lightning node and channel, contribute Lightning protocol improvements across specifications and implementations, including LND and Core Lightning, and propose consensus changes.
 
 [![LNrank](https://lnrank.com/badge/network-small.svg)](https://lnrank.com)
 
-## Current focus
+## Draft BIPs
+
+| BIP | What it does | Code |
+|---|---|---|
+| [OP_CHECKTEMPLATEVERIFY in tapscript](https://github.com/davelund110/bips/blob/bip-tapscript-ctv/bip-tapscript-ctv.mediawiki) | CTV in tapscript only, so Ark users can receive payments while offline without trusting anyone | [Knots](https://github.com/davelund110/bitcoin/tree/29.x-knots-ctv-bip8) |
+| [Remove OP_RETURN outputs](https://github.com/davelund110/bips/blob/bip-remove-op-return/bip-remove-op-return.mediawiki) | Makes new OP_RETURN outputs invalid. Only the witness commitment in the coinbase stays | [Knots](https://github.com/davelund110/bitcoin/tree/29.x-knots-remove-op-return) |
+| [Permanent 6-month rolling coinbase maturity](https://github.com/davelund110/bips/blob/bip-permanent-coinbase-maturity/bip-permanent-coinbase-maturity.mediawiki) | Keeps the 6-month rolling coinbase maturity after the rules of BIP 110 end | [Knots](https://github.com/davelund110/bitcoin/tree/29.x-knots-permanent-coinbase-maturity) |
+
+All three activate by BIP 8-style miner signaling, with mandatory signaling at the end. Discussion is on the [bitcoin-devel mailing list](https://groups.google.com/g/bitcoin-devel).
+
+## Lightning
 
 | Area | What I'm doing |
 |---|---|
